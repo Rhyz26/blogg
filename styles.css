@@ -1,0 +1,48 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 800px;
+    /* Center content */
+    margin: 0 auto;
+    /* Center horizontally */
+    padding: 20px;
+}
+
+div {
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+a {
+    margin-right: 10px;
+    text-decoration: none;
+    /* Remove link underlines */
+    color: #007bff;
+    /* Blue links */
+}
+
+a:hover {
+    text-decoration: underline;
+    /* Underline on hover */
+}
+
+input[type="text"],
+textarea {
+    width: 100%;
+    /* Full-width inputs */
+    padding: 8px;
+    margin-bottom: 10px;
+}
+
+input[type="submit"] {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #0056b3;
+    /* Darker blue on hover */
+}
